@@ -1,0 +1,5 @@
+15 eventos sintéticos | 4 alertas
+09:01:00 | FTP | 192.0.2.10 | falhas repetidas | conta01
+09:02:45 | DVWA | 192.0.2.20 | falhas repetidas | conta02
+09:03:00 | DVWA | 192.0.2.20 | sucesso após falhas | conta02
+09:07:00 | SMB | 192.0.2.30 | falhas em várias contas | possível spraying
